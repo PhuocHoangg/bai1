@@ -19,14 +19,14 @@ public class CauThuRepository implements ICauThuRepository {
                 LocalDate.parse("1991-06-28"),
                 "33 năm",
                 "Tiền vệ",
-                "/kevin.jpg"));
+                "/images/kevin.jpg"));
         cauthuList.add(new CauThu(
                 2,
                 "Lionel Messi",
                 LocalDate.parse("1987-06-24"),
                 "37 năm",
                 "Tiền đạo",
-                "/ronaldo.jpg"));
+                "/images/ronaldo.jpg"));
     }
 
     @Override
